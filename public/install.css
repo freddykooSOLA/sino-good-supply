@@ -1,0 +1,60 @@
+/* HQ-144 安裝彈窗。色用該站既有色。 */
+.jere-install {
+  position: fixed;
+  z-index: 80;
+  left: 12px;
+  right: 12px;
+  bottom: calc(72px + env(safe-area-inset-bottom, 0px));
+  background: #1a1a1a;
+  color: #FFFFFF;
+  border: 1px solid #c9a84c;
+  padding: 14px 14px 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+.jere-install[hidden] {
+  display: none !important;
+}
+.jere-install h2 {
+  margin: 0 0 6px;
+  font-size: 1.05rem;
+  text-wrap: balance;
+}
+.jere-install p {
+  margin: 0 0 12px;
+  font-size: 0.92rem;
+  line-height: 1.45;
+}
+.jere-install-actions {
+  display: flex;
+  gap: 8px;
+}
+.jere-install button {
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0 14px;
+  border: 1px solid #c9a84c;
+  font: inherit;
+  cursor: pointer;
+}
+.jere-install .jere-install-go {
+  flex: 1;
+  background: #c9a84c;
+  color: #1A1A1A;
+}
+.jere-install .jere-install-later {
+  background: #2c2c2c;
+  color: #FFFFFF;
+}
+.jere-install button:hover,
+.jere-install button:focus-visible {
+  outline: 2px solid #FFFFFF;
+  outline-offset: 2px;
+}
+@media (min-width: 1280px) {
+  .jere-install {
+    left: auto;
+    right: 24px;
+    bottom: 24px;
+    width: 360px;
+  }
+}

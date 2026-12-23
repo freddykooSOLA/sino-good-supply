@@ -10,6 +10,11 @@
     @include('partials.seo-head')
     @stack('head')
     @vite(['resources/css/app.css', 'resources/js/app.js'])
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta name="theme-color" content="#1a1a1a">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="/install.css">
 </head>
 <body class="bg-primary-black text-white antialiased">
     <div class="page-transition" data-page-transition aria-hidden="true"></div>
@@ -143,5 +148,6 @@
         });
     </script>
     @stack('scripts')
+  <script src="/install.js" defer></script>
 </body>
 </html>
